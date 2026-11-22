@@ -20,8 +20,8 @@ If no argument is given, the **recommended** profile is used.
 |----------|--------|:-----:|:------:|
 | _(none)_ | Recommended — curated subset, best quality | 35 | ~1001 |
 | `recommended` | Same as default | 35 | ~1001 |
-| `trusted` | All trusted categories K1–K8 | 40 | ~645 |
-| `all` | Everything including K9–K10 | 49 | ~1000 |
+| `trusted` | All trusted categories K1–K8 | 41 | ~645 |
+| `all` | Everything including K9–K10 | 50 | ~1000 |
 
 ## Single Categories
 
@@ -59,6 +59,7 @@ Multiple categories can be combined: `python skills.py K1 K2 K3`
 | `--lang tr` | Force Turkish language |
 | `--lang en` | Force English language |
 | `--dry-run` | Preview repos without installing |
+| `--inspect` | Clone selected repos and report measured `SKILL.md` content, digests and source tier without installing |
 | `--prefix PATH` | Custom install directory |
 | `--uninstall` | Remove all installed skills |
 | `--check` | Pre-flight environment check (Python, Git, network, disk) |
@@ -126,8 +127,8 @@ Hiçbir argüman verilmezse **önerilen** profil kullanılır.
 |---------|------|:----:|:------:|
 | _(yok)_ | Önerilen — küratörlü alt küme, en iyi kalite | 35 | ~1001 |
 | `onerilen` | Varsayılan ile aynı | 35 | ~1001 |
-| `guvenli` | Tüm güvenli kategoriler K1–K8 | 40 | ~645 |
-| `tumu` | K9–K10 dahil her şey | 49 | ~1000 |
+| `guvenli` | Tüm güvenli kategoriler K1–K8 | 41 | ~645 |
+| `tumu` | K9–K10 dahil her şey | 50 | ~1000 |
 
 ## Tek Kategoriler
 
@@ -165,6 +166,7 @@ Birden çok kategori birleştirilebilir: `python skills.py K1 K2 K3`
 | `--lang tr` | Türkçe dilini zorla |
 | `--lang en` | İngilizce dilini zorla |
 | `--dry-run` | Repoları kurmadan önizle |
+| `--inspect` | Seçili depoları klonlayıp ölçülmüş `SKILL.md` içeriğini, özetleri ve kaynak düzeyini kurmadan raporlar |
 | `--prefix PATH` | Özel kurulum dizini |
 | `--uninstall` | Tüm becerileri kaldır |
 | `--check` | Ön uçuş ortam kontrolü (Python, Git, ağ, disk) |
